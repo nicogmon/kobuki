@@ -48,7 +48,7 @@ def start_gz_sim(context, *args, **kwargs):
         launch_arguments={'gz_args': [' -g ']}.items(),
     )
 
-    return [start_gazebo_server_cmd, start_gazebo_client_cmd]
+    return [start_gazebo_server_cmd]
 
 
 def generate_launch_description():
@@ -58,6 +58,7 @@ def generate_launch_description():
             get_package_share_directory('aws_robomaker_small_house_world'),
             'worlds',
             'small_house.world'))
+
 
     start_gazebo_server_cmd = OpaqueFunction(function=start_gz_sim)
 

@@ -43,6 +43,10 @@ install(
   DIRECTORY include/
   DESTINATION include/
 )
+install(
+  DIRECTORY maps/
+  DESTINATION maps/
+)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
